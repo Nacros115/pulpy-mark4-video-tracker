@@ -22,6 +22,13 @@ Buse 0,4 mm. Couche de 0,2 mm conseillée, sauf indication. Quantités pour **un
 | servo/pignon_servo.stl | 1 | PETG | 4 | 100 % | 0,12 mm | non |
 | servo/pignon_tete.stl | 1 | PETG | 4 | 100 % | 0,12 mm | non |
 
+**Engrenages à chevrons**, même denture que la pince v2 du bras PULPY : module 0,8, pression 25°, hélice 25°, pointe à mi-largeur, 0,3 mm d'amincissement par dent.
+
+- Imprime les deux pignons avec la même buse et les mêmes réglages, avec la compensation de pied d'éléphant : une première couche trop large bloque les dents.
+- Ils s'engrènent à la main d'abord, puis se glissent ensemble dans le bras. L'un après l'autre, c'est impossible.
+- Mets les deux points face à face, servo à 1500 µs et antenne à l'opposé de la base.
+- Jeu prévu à la tête : environ 3° au total. Un peu de graisse sur les dents.
+
 ### Version moteur
 
 | Fichier | Qté | Matière | Parois | Remplissage | Couche | Supports |
