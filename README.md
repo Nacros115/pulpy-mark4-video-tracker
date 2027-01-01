@@ -2,6 +2,8 @@
 
 Tracker d'antenne vidéo 5,8 GHz embarqué sous un drone FPV Mark4 7". Il lit Betaflight en MSP et garde une antenne directive pointée vers le point d'armement.
 
+![Versions servo et moteur](images/tracker.png)
+
 > **Pré-test : rien n'a encore volé ni été fabriqué.** Les cotes du Mark4, du servo, du stator et de la caméra thermique sont supposées : mesure-les avant d'imprimer. Règle tout sans hélices, et fais relire le montage avant le premier vol.
 
 ## Contenu
